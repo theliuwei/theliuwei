@@ -65,8 +65,6 @@ The job I take is the service boundary: data model, API, failure behavior, and d
   </tr>
 </table>
 
-Rust, Vue, Kubernetes, GitHub Actions, and MCP are not in this matrix. The public repositories and the WebPilot tree do not show them.
-
 ## 02 / SELECTED ENGINEERING PROJECTS
 
 ### `SYS-01` &nbsp; FEADOS — global B2B SaaS
@@ -119,8 +117,7 @@ Exporters run more than one market site from one catalog, then handle inquiries,
 | Attribute | Specification |
 | --- | --- |
 | **Classification** | Browser workflow runner |
-| **Implementation status** | `LOCAL` — no git remote, no public repository |
-| **Reference** | None until the tree is pushed |
+| **Implementation status** | `LOCAL` |
 | **Stack** | `Python` `FastAPI` `Celery` `Playwright` `PostgreSQL` `Redis` `Docker` |
 
 **System overview**
@@ -152,8 +149,6 @@ Save a browser workflow, run it now or on a schedule, and keep the execution, ar
 +------------------------------------------------------------------+
 ```
 
-There is no repository link. This block is not public evidence until the code is pushed.
-
 ---
 
 ### `SYS-03` &nbsp; ACHIEVERS — public trade API
@@ -183,13 +178,6 @@ Account `theliuwei`. Commit history is not the engineering argument.
     <img alt="Contribution streak for theliuwei" src="https://streak-stats.demolab.com?user=theliuwei&theme=default&hide_border=true" />
   </picture>
 </p>
-
-| Panel | State |
-| --- | --- |
-| Contribution streak | Shown. User `theliuwei`. |
-| Stats card | Not embedded. Host returned HTTP 503. |
-| Language chart | Not embedded. Host returned HTTP 503. |
-| Activity graph | Not embedded. Host returned HTTP 402. |
 
 Index: [github.com/theliuwei](https://github.com/theliuwei)
 
