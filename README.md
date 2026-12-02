@@ -1,137 +1,70 @@
 # LIU WEI
 
-**Software Engineer**
+**SOFTWARE ENGINEER**
 
-Senior backend engineering · SaaS architecture · production systems
+`BACKEND SYSTEMS` · `SAAS ARCHITECTURE` · `AI ENGINEERING`
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,55:0369A1,100:082F49&section=header&text=LIU%20WEI&fontSize=68&fontColor=F8FAFC&fontAlignY=32&desc=SOFTWARE%20ENGINEER&descSize=18&descAlignY=52&animation=fadeIn" width="100%" alt="LIU WEI, software engineer" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=15&duration=2400&pause=1400&color=C2410C&center=false&vCenter=true&width=720&height=24&lines=STATUS+%2F+AVAILABLE+FOR+SENIOR+BACKEND+ROLES;FOCUS+%2F+PRODUCTION+SYSTEMS+AND+SERVICE+BOUNDARIES" alt="Status: available for senior backend roles. Focus: production systems and service boundaries." />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=40&lines=Building+Scalable+Backend+Systems;Engineering+SaaS+Products;Python+Backend+%26+Full-Stack+Development;AI+Agent+%26+Automation+Engineering" alt="Building scalable backend systems, engineering SaaS products, Python backend and full-stack development, AI agent and automation engineering" />
-</p>
+---
 
-<p align="center">
-  <a href="https://feados.com">feados.com</a>
-  &nbsp;·&nbsp;
-  <a href="https://theliuwei.com">theliuwei.com</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:theliuwei@mail.com">theliuwei@mail.com</a>
-  <br/>
-  <img src="https://komarev.com/ghpvc/?username=theliuwei&color=0369A1&style=flat-square&label=profile+views" alt="Profile views for theliuwei" />
-</p>
+`LOC` Nanjing · `CONTACT` theliuwei@mail.com · `SITE` [theliuwei.com](https://theliuwei.com) · `PRODUCT` [feados.com](https://feados.com)
 
-I ship business systems in Python. The boundary I take is the service itself: the data model, the API, what happens when a dependency fails, and how the system is deployed. The live product is [Feados](https://feados.com). The public code you can open today is [Achievers](https://github.com/theliuwei/backend).
+I build backend systems that have to keep working after a dependency fails. The record is a live B2B product, a public trade SaaS, and a local automation service that is not on GitHub yet.
 
-## Stack
+---
 
-Icons are a map. The names under them are the readable fallback.
+## 01 / DISCIPLINES
 
-**Backend engineering**
+| ID | Discipline | Evidenced in the work below |
+| --- | --- | --- |
+| 01 | Backend engineering | Python, FastAPI, Django, PostgreSQL, MySQL, Redis |
+| 02 | Software architecture | SaaS, multi-tenant data, API design, payment webhooks |
+| 03 | Frontend engineering | React, TypeScript, JavaScript |
+| 04 | Infrastructure | Docker, Linux |
+| 05 | AI engineering | Model output kept as a draft. Browser workflows executed by a worker |
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,fastapi,django,postgres,mysql,redis&perline=6" alt="Python, FastAPI, Django, PostgreSQL, MySQL, Redis" />
-</p>
+Rust, Vue, Kubernetes, CI/CD, MCP, and RPA are not listed. They are not what the public repositories or the WebPilot tree show.
 
-Python · FastAPI · Django · PostgreSQL · MySQL · Redis
+---
 
-**Frontend engineering**
+## 02 / SELECTED ENGINEERING PROJECTS
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,ts,js&perline=3" alt="React, TypeScript, JavaScript" />
-</p>
+### FEADOS — global B2B SaaS
 
-React · TypeScript · JavaScript
+`STATUS` Live · `CLASS` Product · `SOURCE` Partial
 
-**Infrastructure**
+**System overview.** Export teams run more than one market site. Feados is the product for that: sites, inquiries, and quotes. I took it from the product definition through backend, admin, storefront, and deployment.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,linux&perline=2" alt="Docker, Linux" />
-</p>
+**Engineering challenges.**
 
-Docker · Linux
+- Keep one tenant from reading another tenant's rows.
+- Accept payment notifications that can arrive twice, or out of order.
+- Let a model draft text without letting it send mail, change a price, or create a product.
 
-Rust, Vue, Kubernetes, MCP, and RPA are not on this page. The public repositories and the WebPilot tree do not show them.
+**Architecture.** The running system is described on [theliuwei.com](https://theliuwei.com). The only public code module is a shared library, not the whole product.
 
-## Selected systems
+**Technology stack.** Python, Django, FastAPI, PostgreSQL, Redis. The public library uses SQLAlchemy and FastAPI.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Implementation status.** The product is on [feados.com](https://feados.com). [feados-common](https://github.com/theliuwei/feados-common) publishes the shared base: snowflake ids, soft delete, session dependency, and exception handlers. Customer counts and revenue are not published.
 
-<a href="https://feados.com">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=118&color=0:020617,100:0369A1&text=Feados&fontColor=F8FAFC&fontSize=36&desc=Global%20B2B%20SaaS&descSize=16&descAlignY=72" width="100%" alt="Feados, global B2B SaaS" />
-</a>
+**Links.** [feados.com](https://feados.com) · [feados-common](https://github.com/theliuwei/feados-common)
 
-### Feados
+---
 
-Multi-market export product. Independent sites, inquiries, and quotes.
+### WEBPILOT — web automation
 
-**Problem.** An export team runs more than one market, with its own site, currency, and inquiry flow.
+`STATUS` Local tree · `CLASS` Service · `SOURCE` Not published
 
-**Engineering.** I took it from the product definition through backend, admin, storefront, and deployment. Tenant isolation, webhook handling, and draft-only model output are written up on the site.
+**System overview.** A person saves a browser workflow, runs it now or on a schedule, and can inspect the execution, artifacts, and billing record.
 
-**Code.** The whole application is not in one public repository. The shared library is [feados-common](https://github.com/theliuwei/feados-common): SQLAlchemy base, snowflake ids, soft delete, and FastAPI exception handlers.
+**Engineering challenges.**
 
-**Link.** [feados.com](https://feados.com)
+- Do not let the browser call private networks, localhost, or cloud metadata addresses.
+- Treat a billing notification as untrusted input. Verify the signature. Apply a paid plan only after that check.
+- Keep a fresh browser context per execution. Do not reuse cookies.
 
-</td>
-<td width="50%" valign="top">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=118&color=0:020617,100:0E7490&text=WebPilot&fontColor=F8FAFC&fontSize=36&desc=Browser%20automation&descSize=16&descAlignY=72" width="100%" alt="WebPilot, browser automation" />
-
-### WebPilot
-
-Browser automation service. Not published.
-
-**Problem.** Run a saved browser workflow on a schedule, then keep the execution, artifacts, and billing traceable.
-
-**Engineering.** FastAPI, Celery, Playwright, PostgreSQL, Redis. Workflow graph, schedules, workspace tokens, notification providers, and a signed billing webhook. Tests cover billing, URL policy, and the public API.
-
-**Constraint.** The tree is local. There is no git remote, so this card has no repository link. It does not count as public evidence until it is pushed.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/theliuwei/backend">
-<img src="https://opengraph.githubassets.com/1/theliuwei/backend" width="100%" alt="Achievers backend repository preview" />
-</a>
-
-### Achievers backend
-
-Foreign-trade SaaS API. This is the public backend.
-
-**Problem.** Products, orders, customers, translations, and tenant data in one API, with role checks.
-
-**Engineering.** Django 6, DRF, MySQL, Redis, JWT, RBAC seed, product and category translations.
-
-**Link.** [theliuwei/backend](https://github.com/theliuwei/backend)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/theliuwei/storefront">
-<img src="https://opengraph.githubassets.com/1/theliuwei/storefront" width="100%" alt="Achievers storefront repository preview" />
-</a>
-
-### Achievers storefront and admin
-
-Tenant-facing site, separate from the admin UI.
-
-**Problem.** Each tenant needs a public site without sharing the admin deployment.
-
-**Engineering.** Storefront routes are `/:tenantCode`, with the API proxied to Django. The admin is React, TypeScript, and Vite in [frontend](https://github.com/theliuwei/frontend).
-
-**Links.** [storefront](https://github.com/theliuwei/storefront) · [frontend](https://github.com/theliuwei/frontend)
-
-</td>
-</tr>
-</table>
-
-## WebPilot request path
+**Architecture.**
 
 ```mermaid
 flowchart LR
@@ -139,37 +72,76 @@ flowchart LR
   API --> DB[(PostgreSQL)]
   API --> Cache[(Redis)]
   API --> Queue[Celery]
-  Queue --> Browser[Playwright worker]
+  Queue --> Worker[Playwright worker]
 ```
 
-The admin submits a workflow. The API writes the execution, Celery runs it, and the worker uses a fresh browser context. That path is in the local tree. It is not a public repository yet.
+**Technology stack.** Python, FastAPI, Celery, Playwright, PostgreSQL, Redis, Docker Compose. Tests cover billing, URL policy, and the public API.
 
-## Operating rules
+**Implementation status.** The tree runs locally. There is no git remote. This section has no repository link, and it is not public evidence until the code is pushed.
+
+---
+
+### ACHIEVERS — public trade SaaS
+
+`STATUS` Public repositories · `CLASS` Reference code · `SOURCE` [backend](https://github.com/theliuwei/backend)
+
+This is the system a reviewer can open today.
+
+**System overview.** API, admin, and a separate tenant site for a foreign-trade product: products, orders, customers, translations, and roles.
+
+**Engineering challenges.** Split the public tenant site from the admin. Seed RBAC instead of hand-editing permissions. Keep tenant registry data in its own module.
+
+**Architecture.** The storefront is served apart from the admin. Its pages are `/:tenantCode`. `/api` is proxied to Django.
+
+**Technology stack.** Django 6, DRF, MySQL, Redis, JWT, React, TypeScript, Vite.
+
+**Implementation status.** Three public repositories. The frontend README is still the Vite template. The application is under `src/`.
+
+**Links.** [backend](https://github.com/theliuwei/backend) · [frontend](https://github.com/theliuwei/frontend) · [storefront](https://github.com/theliuwei/storefront)
+
+<a href="https://github.com/theliuwei/backend"><img src="https://opengraph.githubassets.com/1/theliuwei/backend" width="100%" alt="Preview of the Achievers backend repository" /></a>
+
+---
+
+## 03 / OPERATING RULES
 
 ```text
-liuwei@production:~$ cat RULES
-1. Tenant data is filtered by default.
-2. A webhook is verified, answered quickly, then written once.
-3. Model output is a draft. A person confirms a send, a price, or a new product.
-4. If the model times out, the business path still returns.
+DOC  OPS-01
+1    Tenant rows are filtered by default.
+2    A webhook is verified, answered, then written once.
+3    Model text is a draft. A person confirms a send, a price, or a new product.
+4    If the model times out, the business call still returns.
 ```
 
-Longer versions, with runnable code:
+Written out, with code:
 
 - [AI may draft. A person confirms.](https://theliuwei.com/blog/ai-draft-human-confirm)
 - [When the model fails, the business path still returns.](https://theliuwei.com/blog/llm-graceful-degradation)
 - [One missing filter leaks every tenant.](https://theliuwei.com/blog/django-multi-tenant-isolation)
 - [Stripe webhooks: duplicates, reordering, and yen.](https://theliuwei.com/blog/stripe-webhook-pitfalls)
 
-## Activity
+---
 
-These charts use the GitHub user `theliuwei` only. They are not the engineering argument. The repositories above are.
+## 04 / ACTIVITY
 
-<p align="center">
+Account: `theliuwei`. The chart is a record of commits, not a measure of the systems above.
+
+<p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=theliuwei&theme=github-dark&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=E2E8F0&sideLabels=94A3B8&dates=94A3B8" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=theliuwei&theme=dark&hide_border=true&background=0A0A0A&ring=C2410C&fire=C2410C&currStreakNum=F5F5F5&currStreakLabel=A3A3A3&sideNums=F5F5F5&sideLabels=A3A3A3&dates=737373" />
     <img alt="Contribution streak for theliuwei" src="https://streak-stats.demolab.com?user=theliuwei&theme=default&hide_border=true" />
   </picture>
 </p>
 
-GitHub's stats card and the activity-graph service were down when this page was built (HTTP 503 and 402). They are omitted so the page does not show a broken image.
+| Panel | State |
+| --- | --- |
+| Contribution streak | Shown above. User `theliuwei`. |
+| GitHub stats card | Not embedded. The host returned HTTP 503 at build time. |
+| Language chart | Not embedded. Same host, HTTP 503. |
+| Activity graph | Not embedded. The host returned HTTP 402. |
+
+Repository index: [github.com/theliuwei](https://github.com/theliuwei)
+
+---
+
+`END OF FILE`
