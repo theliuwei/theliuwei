@@ -1,50 +1,72 @@
-<!-- https://github.com/kyechan99/capsule-render -->
-
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=300&&section=header&text=HI%20THERE&fontSize=90&fontAlign=50&fontAlignY=30&desc=I%20am%20liuwei!&descAlign=50&descSize=30&descAlignY=60&animation=twinkling" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:0B1220,100:1E3A8A&section=header&text=Liu%20Wei&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=Backend%20engineer%20%C2%B7%20SaaS%20%C2%B7%20production%20systems&descSize=16&descAlignY=58" alt="Liu Wei, backend engineer" />
 </p>
 
+I design and ship business systems in Python. The work I want is owning a service boundary: data model, API, failure behavior, and the path to production. I am not looking for a role that only implements assigned screens.
 
-<!-- https://github.com/DenverCoder1/readme-typing-svg -->
+Targeting senior Python backend and SaaS engineering roles from March 2027.
+
+[feados.com](https://feados.com) · [theliuwei.com](https://theliuwei.com) · theliuwei@mail.com
+
+## What I can be hired for
+
+- Take a B2B product from an empty repository to a running system, including admin, tenant-facing UI, and deployment shape.
+- Keep tenant data apart by default, instead of remembering to add a filter in every view.
+- Treat payment and webhook handlers as untrusted, repeatable input. Verify the signature, return quickly, and make the write idempotent.
+- Put model output in a draft. Sending mail, changing a price, or creating a product stays a separate action that a person confirms.
+
+## Featured work
+
+### [Feados](https://feados.com) — multi-market B2B SaaS, live
+
+Export teams run more than one market site, with inquiries and quotes in different currencies. Feados is that product. I took it from the product definition through backend, admin, storefront, and deployment.
+
+Public code for the shared library, not the whole application:
+
+[theliuwei/feados-common](https://github.com/theliuwei/feados-common)
+
+That package is the FastAPI and SQLAlchemy base: snowflake ids, soft delete, session dependency, and one exception handler. The product itself is larger than this repository. Read the site and the essays below for the system decisions. I do not publish customer counts or revenue.
+
+### [Achievers](https://github.com/theliuwei/backend) — foreign-trade SaaS, public code
+
+This is the public full-stack snapshot. Three repositories:
+
+- [backend](https://github.com/theliuwei/backend) — Django 6 and DRF, MySQL, Redis, JWT, RBAC seed, product and category translations
+- [frontend](https://github.com/theliuwei/frontend) — React, TypeScript, Vite admin
+- [storefront](https://github.com/theliuwei/storefront) — tenant sites under `/:tenantCode`, API proxied to the backend
+
+Modules in the backend include products, brands, orders, customers, users, regions, and `tenant_registry`. The storefront is deployed separately from the admin. The frontend README is still the Vite template. The application code is in `src/`.
+
+### WebPilot — browser automation, not published
+
+A local FastAPI, Celery, Playwright, PostgreSQL, and Redis system. The tree has execution APIs, a workflow graph, schedules, workspace tokens, notification providers, and Stripe webhook handling with tests around billing, URL policy, and the public API. There is no git remote and no public repository, so this page does not link to code. Until it is public, it cannot carry a hiring review.
+
+## Stack I will defend in an interview
+
+Python, Django, DRF, FastAPI, PostgreSQL, MySQL, Redis, React, TypeScript, Docker.
+
+Rust, Vue, Kubernetes, MCP, and RPA are not listed. They are not what the public repositories, or the WebPilot tree, show.
+
+## Writing
+
+Short essays on decisions, with code that runs:
+
+- [AI may draft, a person confirms](https://theliuwei.com/blog/ai-draft-human-confirm)
+- [When the model fails, the business path still returns](https://theliuwei.com/blog/llm-graceful-degradation)
+- [One missing filter leaks every tenant](https://theliuwei.com/blog/django-multi-tenant-isolation)
+- [Stripe webhooks: duplicates, reordering, and yen](https://theliuwei.com/blog/stripe-webhook-pitfalls)
+
+## GitHub activity
+
+Activity is not the engineering argument. The repositories above are.
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=25&pause=1000&center=true&vCenter=true&random=false&width=600&lines=Welcome+to+my+GitHub+profile+page!;I+am+super+obsessed+with+programming!" />
-</p>
-
-
-<p align="center">
-<!-- https://github.com/anuraghazra/github-readme-stats -->
-<img align="center" width="400" src="https://github-readme-stats.vercel.app/api?username=theliuwei&theme=transparent&show_icons=true&hide_border=true&show=reviews&hide_title=true&hide=contribs" />
-<!-- https://github.com/DenverCoder1/github-readme-streak-stats -->
-<img align="center" width="400" src="https://streak-stats.demolab.com?user=theliuwei&theme=transparent&date_format=%5BY.%5Dn.j&hide_border=true" />
-<br/>
-<!-- https://github.com/Ashutosh00710/github-readme-activity-graph -->
-<img width="800" src="https://github-readme-activity-graph.vercel.app/graph?username=Xiaokang2022&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Graph" />
-<br/>
-<!-- https://github.com/anuraghazra/github-readme-stats -->
-<img align="center" src="https://github-readme-stats.vercel.app/api/wakatime?username=Xiaokang2022&theme=transparent&hide_border=true&layout=compact&langs_count=22" />
-<!-- https://github.com/anuraghazra/github-readme-stats -->
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xiaokang2022&theme=transparent&hide_border=true&layout=donut-vertical&langs_count=6" />
-<br/>
-<!-- https://github.com/tandpfun/skill-icons -->
-<img align="center" src="https://skillicons.dev/icons?i=py,c,cpp,cs,java,html,css,js,ts,md,matlab&theme=light" />
-</p>
-
-
-<!-- https://github.com/badges/shields -->
-
-<p align="center">
-<a href="https://github.com/Xiaokang2022"><img src="https://img.shields.io/badge/GitHub-theliuwei-blue?logo=github" /></a>
-<a href="https://xiaokang2022.blog.csdn.net"><img src="https://img.shields.io/badge/theliuwei-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAB+FBMVEUAAABqMy7wroeAUEvuso1vOTNwOzbxt5WKYFyniYm/qKLe3s1sNTBsNjGQVkhvODR6Rj7ip4XutZOCU07wtpXxupnst5eKXFmJXlrwu5qKbWryv6Hzx62gfXuwiYb44tNvODNWNSuKUUbwr4iKUkXwsImCVUZ3Qjt5UkN3QjvwsYtGLSfws454SERyPzp4RD/ws4/ws49xPzvvtI/xtJBPODJ7S0Z7SkXWnIFiTkbVnIGCU0/ps5TxvaDwvqGSaWWSaGiOaGSTb2uPamXzx7HxyrCjhHrwrYVqMi3wrITuq4RrMy63eF9jPS/Cg2fupoLqqIHopoDfn3rXlnXAfmSwcluNWkfioHzmkXrihXXccW2zdFypbFehZlKFWUVzSTlwSTh7QThuNS9VMyjto4HlpH7ionzjh3bXmXXOkG/Mi22tb1l/UUB9TT15TDxtRzZcNytZNypRMCVPLiTrnn/cnXnZm3fZmHbhgXTddG7IiGvMgGrPY2S2gGK+e2K1dl7CXV6uel28WlqocFika1WnalWdbFOaYk6dYE6SYUySVkaQVUaIVkSCV0OHVEOJTkF4UD2CRTxmQTJaLCZXKyVNKyJJJR9EIx0+IRrTknLffXLabWzZbGzFi2u5emGucFqicVeXaFCSXUp1STpdOy1hNyxdMilXMCfoEl0hAAAAR3RSTlMA/vqLn+7meVAWDgX59/X13LSGgoF7c2hdVlJQLSklEff18/Ly7+zs5ubi4djX1szHxMG5uLSjnZaJhn1pXldEPT05Ny4nGbaUVn8AAAIPSURBVDjLvdNFlxpBEMDxBgLsknX3jbu7e1I1wzC4OyzusO7u7nFPvmYGwr4HWZJc8vI71at/H/rQTf65g3/pReclTX/qj0rKL175fW4ViBCRd0HQWjC/uFGCWaU3i/f3hyLMIXq873alKJVma3oqL8rvTw7Ns+qeALOCuMIEetTsvPBpbpdUsBSk0SMjdGag2ApJzgEBC4qxJdtQJtJDNtuYAjSCvfpMfKeMUslkOp3MoQTwxNLTup4uuyVuSfcqPoTeUfbIicN2JqoDsEW1p9zh6CowIeDXEXIfaMNasHtr+fb1nWXG7fEmGXvT2e2ZlCq4ZqChmVwC46Ar+DYe2dndjAzHk6nEsGx7d+NTPNDvGvTBVXKGMo3ie3/K8n3jm0WT6PK7NTNbm1/Nya4QjvbBOXIZjOPoVK4vmq1mzdwSUKtzGq2VWYwpnTjug2vkAdADiFa12z45EZZ5AVRfwhOTnxPdVsQBit9MiJivkqJ0Vv0x5vig1FOU3jPtcEz7Z7mlil9LOC33TiOiUwEAL139rEvNDQontzpZ95z8VI2IC8BRar16rSI9LXCrarKnWIhogTwWRGHOo2jgoRnA4Ms0ymgA0CKvgeS4y5sC6DAZ5UB19PbJAaZ4ApKn/gjNnXj1xmR63ct1+lg9+UVbJXDknZ1y4FS2Ffgytcch62hN4f/T3lhzgFPV2E7+qx9xsqq+PsbsOwAAAABJRU5ErkJggg==" /></a>
-<a href="https://space.bilibili.com/498105668"><img src="https://img.shields.io/badge/哔哩哔哩-theliuwei-pink?logo=bilibili" /></a>
-<img src="https://img.shields.io/badge/QQ-510897279-green?logo=tencentqq" />
-<!-- https://github.com/antonkomarev/github-profile-views-counter -->
-<img src="https://komarev.com/ghpvc/?username=theliuwei&abbreviated=true&color=yellow" />
-</p>
-
-
-<!-- https://github.com/kyechan99/capsule-render -->
-
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=300&&section=footer&text=THE%20END&fontSize=90&fontAlign=50&fontAlignY=70&desc=Hope%20your%20program%20is%20bug-free!&descAlign=50&descSize=30&descAlignY=40&animation=twinkling" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=theliuwei&show_icons=true&hide_border=true&include_all_commits=false&theme=github_dark" />
+    <img alt="GitHub stats for theliuwei" height="165" src="https://github-readme-stats.vercel.app/api?username=theliuwei&show_icons=true&hide_border=true&include_all_commits=false&theme=default" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=theliuwei&layout=compact&hide_border=true&langs_count=6&theme=github_dark" />
+    <img alt="Top languages for theliuwei" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=theliuwei&layout=compact&hide_border=true&langs_count=6&theme=default" />
+  </picture>
 </p>
