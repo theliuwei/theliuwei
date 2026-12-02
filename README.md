@@ -1,72 +1,175 @@
+# LIU WEI
+
+**Software Engineer**
+
+Senior backend engineering · SaaS architecture · production systems
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:0B1220,100:1E3A8A&section=header&text=Liu%20Wei&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=Backend%20engineer%20%C2%B7%20SaaS%20%C2%B7%20production%20systems&descSize=16&descAlignY=58" alt="Liu Wei, backend engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,55:0369A1,100:082F49&section=header&text=LIU%20WEI&fontSize=68&fontColor=F8FAFC&fontAlignY=32&desc=SOFTWARE%20ENGINEER&descSize=18&descAlignY=52&animation=fadeIn" width="100%" alt="LIU WEI, software engineer" />
 </p>
 
-I design and ship business systems in Python. The work I want is owning a service boundary: data model, API, failure behavior, and the path to production. I am not looking for a role that only implements assigned screens.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=40&lines=Building+Scalable+Backend+Systems;Engineering+SaaS+Products;Python+Backend+%26+Full-Stack+Development;AI+Agent+%26+Automation+Engineering" alt="Building scalable backend systems, engineering SaaS products, Python backend and full-stack development, AI agent and automation engineering" />
+</p>
 
-Targeting senior Python backend and SaaS engineering roles from March 2027.
+<p align="center">
+  <a href="https://feados.com">feados.com</a>
+  &nbsp;·&nbsp;
+  <a href="https://theliuwei.com">theliuwei.com</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:theliuwei@mail.com">theliuwei@mail.com</a>
+  <br/>
+  <img src="https://komarev.com/ghpvc/?username=theliuwei&color=0369A1&style=flat-square&label=profile+views" alt="Profile views for theliuwei" />
+</p>
 
-[feados.com](https://feados.com) · [theliuwei.com](https://theliuwei.com) · theliuwei@mail.com
+I ship business systems in Python. The boundary I take is the service itself: the data model, the API, what happens when a dependency fails, and how the system is deployed. The live product is [Feados](https://feados.com). The public code you can open today is [Achievers](https://github.com/theliuwei/backend).
 
-## What I can be hired for
+## Stack
 
-- Take a B2B product from an empty repository to a running system, including admin, tenant-facing UI, and deployment shape.
-- Keep tenant data apart by default, instead of remembering to add a filter in every view.
-- Treat payment and webhook handlers as untrusted, repeatable input. Verify the signature, return quickly, and make the write idempotent.
-- Put model output in a draft. Sending mail, changing a price, or creating a product stays a separate action that a person confirms.
+Icons are a map. The names under them are the readable fallback.
 
-## Featured work
+**Backend engineering**
 
-### [Feados](https://feados.com) — multi-market B2B SaaS, live
+<p>
+  <img src="https://skillicons.dev/icons?i=py,fastapi,django,postgres,mysql,redis&perline=6" alt="Python, FastAPI, Django, PostgreSQL, MySQL, Redis" />
+</p>
 
-Export teams run more than one market site, with inquiries and quotes in different currencies. Feados is that product. I took it from the product definition through backend, admin, storefront, and deployment.
+Python · FastAPI · Django · PostgreSQL · MySQL · Redis
 
-Public code for the shared library, not the whole application:
+**Frontend engineering**
 
-[theliuwei/feados-common](https://github.com/theliuwei/feados-common)
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,js&perline=3" alt="React, TypeScript, JavaScript" />
+</p>
 
-That package is the FastAPI and SQLAlchemy base: snowflake ids, soft delete, session dependency, and one exception handler. The product itself is larger than this repository. Read the site and the essays below for the system decisions. I do not publish customer counts or revenue.
+React · TypeScript · JavaScript
 
-### [Achievers](https://github.com/theliuwei/backend) — foreign-trade SaaS, public code
+**Infrastructure**
 
-This is the public full-stack snapshot. Three repositories:
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,linux&perline=2" alt="Docker, Linux" />
+</p>
 
-- [backend](https://github.com/theliuwei/backend) — Django 6 and DRF, MySQL, Redis, JWT, RBAC seed, product and category translations
-- [frontend](https://github.com/theliuwei/frontend) — React, TypeScript, Vite admin
-- [storefront](https://github.com/theliuwei/storefront) — tenant sites under `/:tenantCode`, API proxied to the backend
+Docker · Linux
 
-Modules in the backend include products, brands, orders, customers, users, regions, and `tenant_registry`. The storefront is deployed separately from the admin. The frontend README is still the Vite template. The application code is in `src/`.
+Rust, Vue, Kubernetes, MCP, and RPA are not on this page. The public repositories and the WebPilot tree do not show them.
 
-### WebPilot — browser automation, not published
+## Selected systems
 
-A local FastAPI, Celery, Playwright, PostgreSQL, and Redis system. The tree has execution APIs, a workflow graph, schedules, workspace tokens, notification providers, and Stripe webhook handling with tests around billing, URL policy, and the public API. There is no git remote and no public repository, so this page does not link to code. Until it is public, it cannot carry a hiring review.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Stack I will defend in an interview
+<a href="https://feados.com">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=118&color=0:020617,100:0369A1&text=Feados&fontColor=F8FAFC&fontSize=36&desc=Global%20B2B%20SaaS&descSize=16&descAlignY=72" width="100%" alt="Feados, global B2B SaaS" />
+</a>
 
-Python, Django, DRF, FastAPI, PostgreSQL, MySQL, Redis, React, TypeScript, Docker.
+### Feados
 
-Rust, Vue, Kubernetes, MCP, and RPA are not listed. They are not what the public repositories, or the WebPilot tree, show.
+Multi-market export product. Independent sites, inquiries, and quotes.
 
-## Writing
+**Problem.** An export team runs more than one market, with its own site, currency, and inquiry flow.
 
-Short essays on decisions, with code that runs:
+**Engineering.** I took it from the product definition through backend, admin, storefront, and deployment. Tenant isolation, webhook handling, and draft-only model output are written up on the site.
 
-- [AI may draft, a person confirms](https://theliuwei.com/blog/ai-draft-human-confirm)
-- [When the model fails, the business path still returns](https://theliuwei.com/blog/llm-graceful-degradation)
-- [One missing filter leaks every tenant](https://theliuwei.com/blog/django-multi-tenant-isolation)
-- [Stripe webhooks: duplicates, reordering, and yen](https://theliuwei.com/blog/stripe-webhook-pitfalls)
+**Code.** The whole application is not in one public repository. The shared library is [feados-common](https://github.com/theliuwei/feados-common): SQLAlchemy base, snowflake ids, soft delete, and FastAPI exception handlers.
 
-## GitHub activity
+**Link.** [feados.com](https://feados.com)
 
-Activity is not the engineering argument. The repositories above are.
+</td>
+<td width="50%" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=118&color=0:020617,100:0E7490&text=WebPilot&fontColor=F8FAFC&fontSize=36&desc=Browser%20automation&descSize=16&descAlignY=72" width="100%" alt="WebPilot, browser automation" />
+
+### WebPilot
+
+Browser automation service. Not published.
+
+**Problem.** Run a saved browser workflow on a schedule, then keep the execution, artifacts, and billing traceable.
+
+**Engineering.** FastAPI, Celery, Playwright, PostgreSQL, Redis. Workflow graph, schedules, workspace tokens, notification providers, and a signed billing webhook. Tests cover billing, URL policy, and the public API.
+
+**Constraint.** The tree is local. There is no git remote, so this card has no repository link. It does not count as public evidence until it is pushed.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/theliuwei/backend">
+<img src="https://opengraph.githubassets.com/1/theliuwei/backend" width="100%" alt="Achievers backend repository preview" />
+</a>
+
+### Achievers backend
+
+Foreign-trade SaaS API. This is the public backend.
+
+**Problem.** Products, orders, customers, translations, and tenant data in one API, with role checks.
+
+**Engineering.** Django 6, DRF, MySQL, Redis, JWT, RBAC seed, product and category translations.
+
+**Link.** [theliuwei/backend](https://github.com/theliuwei/backend)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/theliuwei/storefront">
+<img src="https://opengraph.githubassets.com/1/theliuwei/storefront" width="100%" alt="Achievers storefront repository preview" />
+</a>
+
+### Achievers storefront and admin
+
+Tenant-facing site, separate from the admin UI.
+
+**Problem.** Each tenant needs a public site without sharing the admin deployment.
+
+**Engineering.** Storefront routes are `/:tenantCode`, with the API proxied to Django. The admin is React, TypeScript, and Vite in [frontend](https://github.com/theliuwei/frontend).
+
+**Links.** [storefront](https://github.com/theliuwei/storefront) · [frontend](https://github.com/theliuwei/frontend)
+
+</td>
+</tr>
+</table>
+
+## WebPilot request path
+
+```mermaid
+flowchart LR
+  UI[React admin] --> API[FastAPI]
+  API --> DB[(PostgreSQL)]
+  API --> Cache[(Redis)]
+  API --> Queue[Celery]
+  Queue --> Browser[Playwright worker]
+```
+
+The admin submits a workflow. The API writes the execution, Celery runs it, and the worker uses a fresh browser context. That path is in the local tree. It is not a public repository yet.
+
+## Operating rules
+
+```text
+liuwei@production:~$ cat RULES
+1. Tenant data is filtered by default.
+2. A webhook is verified, answered quickly, then written once.
+3. Model output is a draft. A person confirms a send, a price, or a new product.
+4. If the model times out, the business path still returns.
+```
+
+Longer versions, with runnable code:
+
+- [AI may draft. A person confirms.](https://theliuwei.com/blog/ai-draft-human-confirm)
+- [When the model fails, the business path still returns.](https://theliuwei.com/blog/llm-graceful-degradation)
+- [One missing filter leaks every tenant.](https://theliuwei.com/blog/django-multi-tenant-isolation)
+- [Stripe webhooks: duplicates, reordering, and yen.](https://theliuwei.com/blog/stripe-webhook-pitfalls)
+
+## Activity
+
+These charts use the GitHub user `theliuwei` only. They are not the engineering argument. The repositories above are.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=theliuwei&show_icons=true&hide_border=true&include_all_commits=false&theme=github_dark" />
-    <img alt="GitHub stats for theliuwei" height="165" src="https://github-readme-stats.vercel.app/api?username=theliuwei&show_icons=true&hide_border=true&include_all_commits=false&theme=default" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=theliuwei&layout=compact&hide_border=true&langs_count=6&theme=github_dark" />
-    <img alt="Top languages for theliuwei" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=theliuwei&layout=compact&hide_border=true&langs_count=6&theme=default" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=theliuwei&theme=github-dark&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=E2E8F0&sideLabels=94A3B8&dates=94A3B8" />
+    <img alt="Contribution streak for theliuwei" src="https://streak-stats.demolab.com?user=theliuwei&theme=default&hide_border=true" />
   </picture>
 </p>
+
+GitHub's stats card and the activity-graph service were down when this page was built (HTTP 503 and 402). They are omitted so the page does not show a broken image.
